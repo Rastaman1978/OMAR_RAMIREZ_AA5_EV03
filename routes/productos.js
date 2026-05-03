@@ -170,3 +170,4 @@ router.patch('/:id/estado', verificarToken, async (req, res) => {
 });
 
 module.exports = router;
+"# Modulo productos" 
