@@ -68,3 +68,4 @@ router.post('/', verificarToken, async (req, res) => {
 });
 
 module.exports = router;
+"# Modulo categorias" 
